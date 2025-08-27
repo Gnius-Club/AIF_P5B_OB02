@@ -1,24 +1,270 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook Sesión 2 5to Primaria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1><span class="book-icon">📋</span> <strong>Playbook Sesión 2: Tu Laboratorio Digital y tu Copiloto, Xolo</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">📝</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Resumen de la Sesión</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos de Aprendizaje:</strong>
+                                    <ul>
+                                        <li><strong>Conceptual:</strong> El alumno comprenderá qué es la plataforma Gnius Space y cuál es su función. Entenderá el rol de Xolo como un copiloto de aprendizaje de IA personalizado y la razón por la que es importante que la IA los "conozca" a través de los tests.</li>
+                                        <li><strong>Procedimental:</strong> El alumno se registrará y navegará por primera vez en Gnius Space. Completará los dos tests Pathfinder (Perfil de Aprendizaje y Tipo de Jugador).</li>
+                                        <li><strong>Actitudinal:</strong> El alumno se sentirá emocionado por tener un asistente de IA (Xolo) y curioso por descubrir sus propios estilos de aprendizaje y juego.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">⚡Misión Launch:</strong> Recargando Motores.</li>
+                                        <li><strong class="tactic-highlight">⚡Briefing:</strong> Tu Laboratorio Digital: Gnius Space.</li>
+                                        <li><strong class="tactic-highlight">⚡Challenge:</strong> Calibrando a tu Copiloto: Conoce a Xolo.</li>
+                                        <li><strong class="tactic-highlight">⚡Landing:</strong> Sincronización Completa.</li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Registro exitoso y primera navegación en Gnius Space.</li>
+                                        <li>Completitud de los dos tests Pathfinder (Perfil de Aprendizaje y Tipo de Jugador).</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Computadoras o tabletas para cada estudiante.</li>
+                                        <li>Presentación de diapositivas (Diapositivas 1-10).</li>
+                                        <li>Lista de usuarios y contraseñas de Gnius Space para cada estudiante.</li>
+                                        <li>Enlaces directos a los dos tests Pathfinder de Gnius Club.</li>
+                                    </ul>
+                                    <strong>Preparación Previa del Facilitador:</strong>
+                                    <ol>
+                                        <li><strong>Verificación de Cuentas:</strong> Asegúrate de que TODAS las cuentas de Gnius Space de los estudiantes estén activas y funcionales. Ten la lista de usuarios y contraseñas a la mano.</li>
+                                        <li><strong>Prueba de Enlaces:</strong> Abre y prueba los enlaces a los dos tests Pathfinder para asegurarte de que funcionan correctamente.</li>
+                                        <li><strong>Familiarización:</strong> Realiza tú mismo los tests Pathfinder para entender la experiencia del estudiante y anticipar posibles preguntas. Navega por Gnius Space para estar preparado para guiar a los alumnos.</li>
+                                        <li><strong>Video-Tutorial:</strong> Ten listo y probado el video-tutorial de Gnius Space.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Misión Launch - Recargando Motores ⏰ 5 minutos</h2>
+                <p>Reconectar con la sesión anterior y establecer claramente la misión del día.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Bienvenida y Conexión ⏰ 2 minutos</h3>
+                            <p>(Proyectar Diapositiva 2: Logo de Gnius Club y la frase "¿Listos para la Misión 2?").</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Hola de nuevo, genios inventores! Bienvenidos a nuestra segunda misión. La semana pasada fue un día histórico, ¿recuerdan por qué? ¡Exacto! Crearon su <strong>Pasaporte de Creador</strong>, su cuenta en MakeCode que guardará todas las increíbles creaciones que harán este año. Ese fue el primer paso para convertirse en verdaderos arquitectos de tecnología. Hoy, vamos a dar el segundo paso: vamos a entrar a nuestro laboratorio secreto, nuestra base de operaciones digital. Y lo más emocionante de todo, van a conocer a alguien que los estará esperando adentro. ¿Listos? ¡Vamos a empezar con nuestro ritual para activar esa energía creadora! Manos juntas y decimos... ¡Gracias por asistir!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Objetivos de la Misión de Hoy ⏰ 3 minutos</h3>
+                            <p>(Proyectar Diapositiva 3: "Misión de Hoy" con tres iconos: una pantalla de computadora (Gnius Space), un ajolote (Xolo), y un mapa de un cerebro (Pathfinder Tests)).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Excelente energía, equipo. Hoy nuestra misión es crucial. Tiene tres objetivos que nos prepararán para el resto del año. <strong>Primero (señalar icono 1)</strong>, vamos a recibir las llaves y explorar por primera vez nuestro laboratorio digital: <strong>Gnius Space</strong>. Aquí es donde encontrarán todas sus misiones y verán su progreso. <strong>Segundo (señalar icono 2)</strong>, van a conocer a <strong>Xolo</strong>, su copiloto de Inteligencia Artificial personal. ¡Será su guía, su mentor y su compañero de equipo durante todo el año! Y <strong>tercero (señalar icono 3)</strong>, vamos a ayudar a Xolo a conocernos. Haremos unos quizzes muy divertidos para que Xolo entienda cómo funciona nuestro cerebro y cómo nos gusta aprender. ¡Así podrá ayudarnos de la mejor manera posible!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Briefing - Tu Laboratorio Digital: Gnius Space ⏰ 10 minutos</h2>
+                <p>Que todos los estudiantes ingresen exitosamente a Gnius Space y se familiaricen con su interfaz.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Presentación de Gnius Space ⏰ 3 minutos</h3>
+                            <p>(Proyectar Diapositiva 4: Una captura de pantalla atractiva del dashboard de Gnius Space).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Muy bien, inventores. Les presento Gnius Space. Este no es un sitio web cualquiera. Este es su centro de mando personal. Piensen en él como el tablero de una nave espacial. Desde aquí, podrán ver las misiones que tenemos cada semana, podrán subir las evidencias de sus increíbles proyectos, verán cuántos <strong>Mon-e</strong> han ganado, y tendrán acceso a todas las herramientas que necesitan. Es su portafolio, su agenda y su sala de trofeos, ¡todo en un solo lugar! Es el espacio donde su viaje como creador Gnius quedará registrado.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Video-Tour Guiado ⏰ 4 minutos</h3>
+                            <p>(Proyectar Diapositiva 5: Reproducir el video-tutorial oficial de Gnius Space).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Para que se conviertan en expertos navegantes de su laboratorio, hemos preparado un video-tour súper rápido. Pongan mucha atención a la pantalla. El video les mostrará dónde encontrar las secciones más importantes: cómo ver su próxima misión, dónde entregar un proyecto y cómo revisar sus recompensas. ¡Atentos!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: ¡Manos a la Obra! Primer Ingreso ⏰ 3 minutos</h3>
+                            <p>(El facilitador comienza a entregar las tarjetas con los usuarios y contraseñas. Proyectar Diapositiva 6 con la URL de Gnius Space bien visible).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Ahora es su turno! Les entregaré sus credenciales secretas de acceso. Son únicas y personales, ¡no las compartan con nadie! Ingresen a la página que ven en la pantalla y usen su usuario y contraseña para entrar a su propio Gnius Space. Tómense un minuto para explorar y encontrar la sección de 'Misiones'. Si alguien tiene algún problema para entrar, levante la mano inmediatamente y voy a ayudarle. ¡Bienvenidos a su laboratorio digital, genios!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge - Calibrando a tu Copiloto ⏰ 25 minutos</h2>
+                <p>Presentar a Xolo y guiar a los estudiantes a completar los dos Pathfinder Tests.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: La Gran Revelación: ¿Quién es Xolo? ⏰ 5 minutos</h3>
+                            <p>(Proyectar Diapositiva 7: Una imagen genial y amigable de Xolo, el ajolote IA).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Increíble, ya están todos dentro de su laboratorio. Y como les prometí, alguien los estaba esperando. Les presento a <strong>Xolo</strong>. Xolo no es un simple programa, es su <strong>copiloto de aprendizaje</strong>. ¿Saben qué es un copiloto? En las carreras de autos, es la persona que se sienta junto al piloto, le da el mapa, le avisa de las curvas peligrosas y le ayuda a trazar la mejor estrategia para ganar.
+                                <br>Xolo es exactamente eso, pero para su aprendizaje. Es una Inteligencia Artificial, un cerebro digital que hemos creado en Gnius Club para ayudarlos. Cuando se sientan atorados, Xolo les dará una pista. Cuando no entiendan un concepto, Xolo se los explicará de otra manera. Cuando tengan una idea, Xolo les ayudará a convertirla en un plan. Es como tener un mentor experto que vive en su computadora, ¡y está aquí 100% para ustedes! Se inspira en los ajolotes, animales mexicanos únicos que pueden regenerarse y adaptarse. Así es Xolo, ¡siempre adaptándose para ayudarlos a ustedes!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: La Misión de Xolo: Los Pathfinder Tests ⏰ 5 minutos</h3>
+                            <p>(Proyectar Diapositiva 8: Dos iconos, uno representando 'Estilos de Aprendizaje' y otro 'Tipos de Jugador').</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Pero para que Xolo sea el mejor copiloto del mundo, necesita algo muy importante: ¡un mapa de su cerebro! No, tranquilos, ¡no es nada de ciencia ficción! Para que Xolo pueda darles las mejores pistas y explicaciones, necesita saber <strong>cómo aprenden ustedes</strong>. ¿Aprenden mejor viendo imágenes? ¿O quizás construyendo cosas con sus manos? ¿O escuchando una historia? Todos somos diferentes.
+                                <br>Por eso, nuestra misión de hoy es ayudar a Xolo a crear ese mapa. Vamos a realizar dos quizzes súper rápidos y divertidos llamados los <strong>'Pathfinder Tests'</strong>. El primer test le dirá a Xolo cuál es su <strong>superpoder de aprendizaje</strong>. El segundo test le dirá <strong>qué tipo de desafíos les divierten más</strong>. ¿Les gusta competir? ¿Les gusta explorar? ¿O prefieren coleccionar cosas? ¡Esto es clave para que Xolo haga su aprendizaje más emocionante y personalizado!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ejecución de los Tests Pathfinder ⏰ 15 minutos</h3>
+                            <p>(Proyectar Diapositiva 9: Los dos enlaces a los tests, claros y grandes, quizás con códigos QR).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Muy bien, equipo, es hora de la calibración! En Gnius Space, encontrarán la sección 'Pathfinder'. Hagan clic ahí. Van a responder los dos quizzes. Tómense su tiempo, lean bien cada pregunta y respondan con total honestidad. Recuerden, aquí no hay respuestas correctas o incorrectas, ¡solo <strong>sus</strong> respuestas! Esto no es un examen, es una herramienta para descubrir sus propios talentos. ¡Adelante! Y cuando terminen, pueden explorar un poco más su Gnius Space en silencio hasta que todos hayamos finalizado.
+                                <br><strong>(El facilitador circula por el salón, asegurándose de que todos puedan acceder a los tests, resolviendo dudas y manteniendo un ambiente de concentración y autodescubrimiento).</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                 <h2>⚡ Actividad 4: Landing - Sincronización Completa ⏰ 5 minutos</h2>
+                <p>Recapitular los logros de la sesión y generar una fuerte anticipación para la siguiente, donde finalmente usarán a Xolo.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recapitulación y Éxito de la Misión ⏰ 2 minutos</h3>
+                            <p>El facilitador resume los logros y refuerza la importancia de la tarea completada.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Misión cumplida, genios! ¡Estoy impresionado! Hoy han logrado algo gigantesco: no solo entraron a su base de operaciones digital, sino que han completado la calibración de su copiloto personal de IA. Los datos que acaban de proporcionar son increíblemente valiosos. Ahora, Xolo está procesando esa información para prepararse y ser el mejor asistente posible para cada uno de ustedes de forma individual. ¡Han completado un paso que muchos profesionales de la tecnología apenas están comenzando a explorar!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Avance de la Próxima Misión: ¡El Vibe Coding! ⏰ 3 minutos</h3>
+                            <p>(Proyectar Diapositiva 10: Una imagen que muestre una burbuja de idea ('vibe') transformándose a través de Xolo en un plan de código (GCS)).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Ahora que Xolo está sincronizado con ustedes, la verdadera magia está por comenzar. En nuestra próxima misión, aprenderán el secreto más grande de Gnius Club: el <strong>Vibe Coding</strong>. Descubrirán cómo tomar una idea loca y emocionante de su imaginación, su 'vibe', y comunicársela a Xolo para que él la transforme en un plan exacto, paso a paso, para construir un robot. Será nuestra primera colaboración creativa real con una Inteligencia Artificial. Prepárense, porque la próxima semana, empezamos a construir. ¡Nos vemos, inventores!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
